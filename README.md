@@ -1,4 +1,4 @@
 # demo
 good morning
-<pr>
+<ps>
 Author - chandan E
